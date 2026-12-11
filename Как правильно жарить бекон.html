@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Как правильно жарить бекон</title>
+<meta name="claude:search" content="Небольшой сайт-инструкция на русском: как правильно пожарить бекон на сковороде и в духовке. Есть интерактивная симуляция сковороды с выбором толщины ломтика и кнопкой запуска, пошаговый рецепт, сравнение способов (сковорода, духовка, аэрогриль, микроволновка), список ошибок и ответы на частые вопросы.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#EAEFF2; --ink:#22303A; --muted:#55656F; --panel:#F8FAFB; --line:#C9D3D9;
+  --accent:#A8321F; --pan:#2F3E48; --pan-ink:#F3F6F8;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#171F25;--ink:#E7EDF0;--muted:#9FB0B9;--panel:#1F2A32;--line:#33424C;--accent:#E8806C;--pan:#0F1519;--pan-ink:#E7EDF0;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#171F25;--ink:#E7EDF0;--muted:#9FB0B9;--panel:#1F2A32;--line:#33424C;--accent:#E8806C;--pan:#0F1519;--pan-ink:#E7EDF0;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.125rem/1.65 "Source Serif 4",Georgia,serif}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;line-height:1.1;margin:0}
+h1{font-weight:800;font-size:clamp(2.4rem,9vw,4.4rem);letter-spacing:-.02em}
+h2{font-weight:800;font-size:clamp(1.6rem,5vw,2.2rem);margin:3.5rem 0 1rem;letter-spacing:-.01em}
+h3{font-weight:500;font-size:1.15rem}
+header{padding:3rem 0 2rem}
+.lead{font-size:1.25rem;color:var(--muted);max-width:36rem;margin:1.2rem 0 0}
+.pan{background:var(--pan);color:var(--pan-ink);border-radius:2rem;padding:1.5rem 1.25rem 1.75rem;margin-top:1rem}
+.pan svg{display:block;width:100%;height:auto}
+.stage{font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:800;font-size:1.5rem;margin:.9rem 0 .2rem}
+.desc{margin:0;opacity:.85;min-height:3.3em}
+.ctl{display:flex;align-items:center;gap:1rem;margin-top:1rem;font-family:"Bricolage Grotesque",Arial,sans-serif}
+.ctl output{min-width:5.5rem;font-weight:800;font-size:1.3rem;text-align:right}
+input[type=range]{flex:1;accent-color:#E8806C;height:2rem}
+input[type=range]:focus-visible{outline:3px solid #E8806C;outline-offset:3px}
+ol.steps{padding:0;margin:0;list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:2.6rem 1fr;gap:.5rem;padding:1.1rem 0;border-top:1px solid var(--line)}
+ol.steps li::before{content:counter(s);font:800 1.8rem/1 "Bricolage Grotesque",Arial,sans-serif;color:var(--accent)}
+ol.steps p{margin:.25rem 0 0;color:var(--muted)}
+.facts{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:1rem;overflow:hidden}
+.facts div{background:var(--panel);padding:1rem 1.1rem}
+.facts b{font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:800;display:block}
+.facts span{color:var(--muted)}
+@media(min-width:34rem){.facts{grid-template-columns:1fr 1fr}}
+.table-scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:30rem}
+th,td{text-align:left;padding:.75rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:500;color:var(--muted)}
+.mistakes{padding:0;list-style:none;margin:0}
+.mistakes li{padding:.9rem 0 .9rem 1.6rem;border-top:1px solid var(--line);position:relative}
+.mistakes li::before{content:"✕";position:absolute;left:0;color:var(--accent);font-weight:600}
+.mistakes b{font-weight:600}
+footer{margin:4rem 0 2rem;color:var(--muted);font-size:1rem}
+
+.donate{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--accent);color:#fff;display:flex;gap:.6rem;align-items:center;justify-content:center;flex-wrap:wrap;padding:.6rem 1rem;font-family:"Bricolage Grotesque",Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--accent);z-index:21}
+.donate span{font-weight:500}
+.btn{font:800 1rem "Bricolage Grotesque",Arial,sans-serif;border:0;border-radius:2rem;padding:.55rem 1.1rem;cursor:pointer;text-decoration:none;display:inline-block}
+.btn-main{background:#fff;color:#8A2615}
+.btn-alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+dialog{border:0;border-radius:1.5rem;padding:1.5rem;max-width:22rem;width:calc(100% - 2rem);background:var(--panel);color:var(--ink);text-align:center}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog img{width:100%;height:auto;border-radius:.75rem;background:#fff}
+dialog p{margin:.8rem 0;color:var(--muted);font-size:1rem}
+dialog .btn-main{background:var(--accent);color:#fff}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0 0;padding:0;list-style:none}
+.chips a{display:inline-block;padding:.4rem .9rem;border-radius:2rem;border:1px solid var(--line);color:var(--ink);text-decoration:none;font:500 .95rem "Bricolage Grotesque",Arial,sans-serif;background:var(--panel)}
+.chips a:hover{border-color:var(--accent)}
+.chips a:focus-visible,summary:focus-visible,.seg button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-top:1rem}
+.seg{display:inline-flex;border-radius:2rem;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);overflow:hidden}
+.seg button{background:none;border:0;color:inherit;font:500 .95rem "Bricolage Grotesque",Arial,sans-serif;padding:.5rem .9rem;cursor:pointer}
+.seg button[aria-pressed=true]{background:#E8806C;color:#1a1210;font-weight:800}
+details{border-top:1px solid var(--line);padding:.9rem 0}
+summary{cursor:pointer;font:500 1.1rem "Bricolage Grotesque",Arial,sans-serif}
+details p{margin:.6rem 0 0;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="donate">
+  <span>Понравилось? Подкиньте на бекон 🥓</span>
+  <button class="btn btn-main" type="button" id="qr-open">Пожертвовать на бекон</button>
+</div>
+<dialog id="qr" aria-label="QR-код для пожертвования">
+  <img alt="QR-код для пожертвования на бекон" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAMgCAYAAADbcAZoAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAABckSURBVHic7dnBbuw4lkBBc5D//8ucdQPu6ld0vqO8dMQ+oSuSkn2gtffeXwAAAIH/e3oAAADg9xAgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGReTw/Az621nh6Br6+vvXd6vSn7frouU+6vNuWc1fs+ZV1O1fc3xZTzyXt5HubzBQQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMi8nh6A5+y9nx7hI621Rlyv3r/TOev1PDXlebj9vEwx5bycmnLOpuzDlDlrt78n+O98AQEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADKvpwdgnrXW0yP8kb330yP8VVP24dTp/p2uy+nv6nN2+/VO1c9DfT7r652a8hxNMeU9b//4t3wBAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMq+nBwD4zlorvd7e++h3p3O63nvV93e7ev9OTTmfwH/yBQQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMi8nh4Afru999Hv1lpXX692+3qeXm+K28/nFLefM+A9fAEBAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyr6cHYJ6999Mj8ANrrauvd3o+bz/Xp/d3un9T9v3U6f3Vc9b7fvtzVLOe3MoXEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAIPN6egCes9Z6egS+zvdh7+16rvfXr3eqvr9Tt++f6733eqf8vYX/5AsIAACQESAAAEBGgAAAABkBAgAAZAQIAACQESAAAEBGgAAAABkBAgAAZAQIAACQESAAAEBGgAAAABkBAgAAZAQIAACQWXvv/fQQ8JuttY5+d/ronl7v1JRXTL0PU0xZl9vP9ZR9OHX7/QH/yRcQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgs/be++kh+Jm11tHvbP336vU8vV6tPi/1ukzZv9ufW8/fe9Xrcvt74pR1+d7t7zP+O19AAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAzOvpAZhnrZVeb+999LvTOadc79TpnLfv++1uX5fbn7/alHXxvv7elDn5vXwBAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMq+nB+Dn9t5Pj/BHTudca715kr9zvSn7UKv3fco+1HNOef6m7N8U9XM05XpTeB64lS8gAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABAZu2999ND8DNrraPfnW796fVO1XO63nuvd8qr6TNMOWe3X+/UlOfo9nWp7+/UlPPCfL6AAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAmbX33k8Pwc+stY5+V2/96ZynTu/PnO9V39+U9fT8vdeU9+Cp2/fv1O3vwSmcT/4tX0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAIDM6+kBeM5a6+h3e+/0d6fq+zu9Xj0n36v3/dTt5/pUfX+3X+/UlL8rU9bllL8PfDpfQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgMzae++nh+AZa62nR/gj9RE9XZfTOafsw6l6Xabsw+1znqr3/dSUOW835Xm4/T1/yvPwe/kCAgAAZAQIAACQESAAAEBGgAAAABkBAgAAZAQIAACQESAAAEBGgAAAABkBAgAAZAQIAACQESAAAEBGgAAAABkBAgAAZF5PD8A8e+/0emuto9+dzlnf36nTOU/Xs1bf3+3rOcXt75f6vNy+nlNM2YdTt+8f7+cLCAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkHk9PQA/t9Y6+t3e+82T/LPTOadc79TpPky5v9vdvn/1+8X77Hu339/t6nNdP39Tnls+hy8gAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABAZu2999ND8DustZ4e4Y+cPhL1/d0+Z+10Xep9mHK929m/95qynnzPuebf8gUEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADIvJ4egJ9baz09wl+1906vV6/n6f2dzllf73b1Pkwx5byc7sOU/ZuyD7yX9zyfzhcQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAg83p6APhb1lpHv9t7p9c7dTrnlOvV63nq9vNy+3M0ZR/q54/3mvI8TJmT+XwBAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMq+nB2CevXd6vbXW1dc7dTrn6f7V16vP2al6XU5NeY6mnM9TU94v9T6cmvJ+mfI8nJoyJ5/DFxAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACDzenoA+F/23k+P8EfWWk+P8EfqOevrnZ4X+/e929fzdvX703n5Xr0uU/Zhyt933s8XEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAILP23vvpIeCfrLWeHuEjTXl07d9nmHJebnf781Cfs3o9p9yf551P5wsIAACQESAAAEBGgAAAABkBAgAAZAQIAACQESAAAEBGgAAAABkBAgAAZAQIAACQESAAAEBGgAAAABkBAgAAZAQIAACQeT09AD+31np6hI+09356hL/qdN9P16U+Z1PmPFXf3+37N+V6U9T3N+W5Bd7DFxAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACDzenoAfm7vffS7tdabJ/k7Tu/v1Om63L4PtXpd6nN2asqcfM/+fW/K+7P++zDlvNTrwny+gAAAABkBAgAAZAQIAACQESAAAEBGgAAAABkBAgAAZAQIAACQESAAAEBGgAAAABkBAgAAZAQIAACQESAAAEBGgAAAAJnX0wMwz9776HdrrTdP8ndMub96ztPrnZoy5xRTzqdzPduU/ZuyD1Oe21NTnlvezxcQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgs/be++kh4JOstdLr1Y/glPsz53s5Z987nXPKelqX95rynpiyD/4F/b18AQEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADJr772fHoKfWWul1zs9MvWcp6Y8EqfrOeX+Tt2+Lrc/R7ff36kp59rfo+/Zh+9NOde8ny8gAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABARoAAAAAZAQIAAGQECAAAkBEgAABA5vX0ADxn7330u7VWer3a6f3xvfq8TDnXU56jKc9DvQ/1utT3d8o+/E5T3md8Dl9AAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAzNp776eH4GfWWke/q7d+ypy103U5NWXfp5iynrc/R1Pcvn9T3mfeS9+bsi5Tngf+O19AAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAzOvpAXjOWuvod3vvN0/yWaasy+37cOp0XU73/dSU69XrWZ/reh9O3b5/U/Zhynu3Xs/b95338wUEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADICBAAACAjQAAAgIwAAQAAMgIEAADIrL33fnoIfmatdfQ7W/9ep/tw6vb9q8/1lOdoypy1KesyZU6+N+U97/3Jp/MFBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyLyeHoB51lpHv9t7v3mSf3Y6Z23KutRz1qbsQ60+L/W63L4PU0w5L7Upz9/tfx94P19AAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAzNp776eHgN9srXX0u9NH9/R6p+o5b1+XU/X9TWEf3svz915TzsuU9eRz+AICAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkXk8PwM+ttZ4ega+vr713+rva6Zyn5/P2652acn+u997fec9/hvq8TGFd+Ld8AQEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADKvpwfgOXvvp0f4SGutp0f4I/WcU9alPte3X+/U6Xk5vb/6eqdun3PKvp+a8vxNOS/8Xr6AAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAmdfTAzDPWuvpEf7I3vvpET5SvS5TzsuUOfne6bmesu+nc9bP+5R9mLLvU9T77u/7fL6AAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAmdfTAwCttdbR7/beb57kn53OeWrK/U2Zs2Y93+t0Xep9uH3f6zlP3X5/vJ8vIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQOb19ADAmb330e/WWunvTp3eX+10Xer9q9fz9vubsu+3P7f1etamPA9T3td8Dl9AAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAzOvpAZhn7/30CHx9fa21jn53un9Trne7+vnzvH/v9nNd7/uUdTk15bxMec97L83nCwgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJARIAAAQEaAAAAAGQECAABkBAgAAJB5PT0Az1lrPT0CX/0+3H69vXd6vdP7m7Iup3PW+3BqyntwyrmuOWefcb1TU/aP9/MFBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyAgQAAAgI0AAAICMAAEAADICBAAAyKy99356CAAA4HfwBQQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAyAgQAAMgIEAAAICNAAACAjAABAAAy/w81FcqJ66fEsQAAAABJRU5ErkJggg==">
+  <p>Откройте приложение банка и отсканируйте код. Спасибо за бекон!</p>
+  <p><button class="btn btn-alt" type="button" id="qr-close" style="color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)">Закрыть</button></p>
+</dialog>
+<div class="wrap">
+<header>
+  <h1>Как правильно жарить бекон</h1>
+  <p class="lead">Секрет простой: начинайте с холодной сковороды и не торопитесь. Так жир успевает вытопиться, а бекон получается хрустящим, а не резиновым.</p>
+  <ul class="chips"><li><a href="#t-demo">Симуляция</a></li><li><a href="#t-gear">Что нужно</a></li><li><a href="#t-how">Пошагово</a></li><li><a href="#t-methods">Способы</a></li><li><a href="#t-err">Ошибки</a></li><li><a href="#t-faq">Вопросы</a></li></ul>
+</header>
+
+<main>
+<section aria-labelledby="t-demo">
+  <h2 id="t-demo" style="margin-top:1rem">Что происходит со сковородой</h2>
+  <p>Выберите толщину и нажмите «Запустить»: одна секунда равна одной минуте на среднем-слабом огне. Ползунок можно двигать и вручную.</p>
+  <div class="pan">
+    <svg viewBox="0 0 400 130" role="img" aria-label="Ломтик бекона на сковороде" id="strip-svg">
+      <defs>
+        <clipPath id="wave"><path id="wavepath" d="M10 30 Q60 6 110 30 T210 30 T310 30 T390 30 L390 100 Q340 124 290 100 T190 100 T90 100 T10 100 Z"/></clipPath>
+      </defs>
+      <g clip-path="url(#wave)" id="stripes"></g>
+    </svg>
+    <p class="stage" id="stage"></p>
+    <p class="desc" id="desc"></p>
+    <div class="row">
+      <div class="seg" role="group" aria-label="Толщина нарезки" id="seg"><button type="button" data-f="0.7" aria-pressed="false">Тонкий</button><button type="button" data-f="1" aria-pressed="true">Средний</button><button type="button" data-f="1.4" aria-pressed="false">Толстый</button></div>
+      <button class="btn btn-main" type="button" id="play">Запустить</button>
+    </div>
+    <div class="ctl">
+      <input type="range" id="t" min="0" max="18" step="1" value="0" aria-label="Время жарки в минутах">
+      <output id="tout" for="t">0 мин</output>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="t-gear">
+  <h2 id="t-gear">Что понадобится</h2>
+  <div class="facts">
+    <div><b>Бекон</b><span>6–8 ломтиков на порцию. Берите с ровными прослойками мяса и сала</span></div>
+    <div><b>Сковорода</b><span>С толстым дном: чугунная или хорошая антипригарная</span></div>
+    <div><b>Щипцы или вилка</b><span>Чтобы переворачивать и не обжечься брызгами</span></div>
+    <div><b>Бумажные полотенца</b><span>Для лишнего жира после жарки</span></div>
+    <div><b>Банка для жира</b><span>Чистая, лучше стеклянная</span></div>
+    <div><b>Время</b><span>10–15 минут от включения плиты до тарелки</span></div>
+  </div>
+</section>
+
+<section aria-labelledby="t-how">
+  <h2 id="t-how">Пошагово на сковороде</h2>
+  <ol class="steps">
+    <li><div><h3>Выложите бекон на холодную сковороду</h3><p>Ломтики встык, но без нахлёста. Масло не нужно: жира в беконе хватит.</p></div></li>
+    <li><div><h3>Включите средне-слабый огонь</h3><p>Если жарить на сильном, снаружи подгорит, а внутри останется сырое сало.</p></div></li>
+    <li><div><h3>Ждите 3–4 минуты, затем переверните</h3><p>Используйте щипцы или вилку. Ломтики, слипшиеся при выкладывании, сами разойдутся, когда жир потечёт.</p></div></li>
+    <li><div><h3>Жарьте ещё 4–6 минут</h3><p>Снимайте, когда бекон золотисто-красный. На тарелке он дойдёт ещё немного.</p></div></li>
+    <li><div><h3>Промокните бумажным полотенцем</h3><p>Лишний жир уйдёт за минуту, и корочка останется хрустящей.</p></div></li>
+  </ol>
+</section>
+
+<section aria-labelledby="t-methods">
+  <h2 id="t-methods">Другие способы</h2>
+  <p>Время ориентировочное: оно зависит от толщины ломтиков и мощности техники.</p>
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th>Способ</th><th>Как</th><th>Время</th></tr></thead>
+    <tbody>
+      <tr><td>Сковорода</td><td>С холодной, средне-слабый огонь</td><td>8–12 минут</td></tr>
+      <tr><td>Духовка</td><td>200 °C, противень с решёткой</td><td>15–20 минут</td></tr>
+      <tr><td>Аэрогриль</td><td>180 °C, в один слой</td><td>8–10 минут</td></tr>
+      <tr><td>Микроволновка</td><td>Между слоями бумажных полотенец, высокая мощность</td><td>3–5 минут на 4 ломтика</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section aria-labelledby="t-oven">
+  <h2 id="t-oven">Если нужно много: духовка</h2>
+  <div class="facts">
+    <div><b>Температура</b><span>200 °C, холодная духовка не нужна: ставьте в разогретую</span></div>
+    <div><b>Время</b><span>15–20 минут, переворачивать не нужно</span></div>
+    <div><b>Посуда</b><span>Противень с решёткой или фольгой с бортиками</span></div>
+    <div><b>Плюс</b><span>Ломтики ровные, на плите чисто, брызг почти нет</span></div>
+  </div>
+</section>
+
+<section aria-labelledby="t-thick">
+  <h2 id="t-thick">Время зависит от толщины</h2>
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th>Нарезка</th><th>Сковорода</th><th>Результат</th></tr></thead>
+    <tbody>
+      <tr><td>Тонкая, 1–2 мм</td><td>6–8 минут</td><td>Очень хрустящий, легко пережарить</td></tr>
+      <tr><td>Средняя, 3 мм</td><td>8–12 минут</td><td>Хруст снаружи, мягкая серединка</td></tr>
+      <tr><td>Толстая, 5 мм и больше</td><td>12–15 минут, огонь слабее</td><td>Мясистый, почти как стейк</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section aria-labelledby="t-err">
+  <h2 id="t-err">Частые ошибки</h2>
+  <ul class="mistakes">
+    <li><b>Горячая сковорода сразу.</b> Корочка схватывается, жир остаётся внутри, и бекон выходит жёстким.</li>
+    <li><b>Слишком много ломтиков.</b> Они парятся в собственном жире вместо того, чтобы жариться.</li>
+    <li><b>Постоянные перевороты.</b> Хватит одного, максимум двух.</li>
+    <li><b>Отойти от плиты.</b> Между золотистым и горелым беконом буквально минута.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="t-fat">
+  <h2 id="t-fat">Не выливайте жир</h2>
+  <p>Перелейте остывший жир в чистую банку и храните в холодильнике. Он отлично подходит для яичницы, жареной картошки и овощей. Следите, чтобы в нём не оставалось подгоревших крошек.</p>
+</section>
+<section aria-labelledby="t-faq">
+  <h2 id="t-faq">Вопросы и ответы</h2>
+  <details><summary>Почему бекон скручивается?</summary><p>Мясо и сало сжимаются с разной скоростью. Помогает слабый огонь, а в начале можно слегка прижать ломтики лопаткой.</p></details>
+  <details><summary>Почему он так брызгает?</summary><p>Огонь слишком сильный или на ломтиках осталась влага. Убавьте нагрев и накройте сковороду сетчатой крышкой. Воду в горячий жир не лейте.</p></details>
+  <details><summary>Можно ли жарить замороженный?</summary><p>Лучше разморозить в холодильнике. Если некогда, разъедините ломтики, как только они чуть прогреются, и жарьте на слабом огне дольше обычного.</p></details>
+  <details><summary>Как хранить готовый бекон?</summary><p>В закрытом контейнере в холодильнике, примерно до 4 дней. Разогревайте на сковороде или в духовке, чтобы вернуть хруст.</p></details>
+</section>
+</main>
+<footer>Приятного аппетита!</footer>
+</div>
+
+<script>
+(function(){
+  var stages=[
+    [0,"Холодная сковорода","Ломтики только что легли в сковороду. Огонь средне-слабый, масла не нужно."],
+    [3,"Жир начинает топиться","Сало светлеет и становится прозрачным, сковорода потрескивает. Пора переворачивать."],
+    [6,"Золотистый, ещё мягкий","Края приподнимаются, мясные полоски темнеют. Для любителей мягкого бекона уже можно снимать."],
+    [9,"Хрустящий — самое то","Жир вытопился, ломтик румяный и ломается с хрустом. Снимайте и промокайте салфеткой."],
+    [12,"Пережарен","Края чернеют, вкус горчит. Лучше начать заново с новым ломтиком."]
+  ];
+  var raw={meat:[205,98,92],fat:[246,222,214]},done={meat:[106,45,24],fat:[196,128,70]},burnt={meat:[38,22,16],fat:[58,36,24]};
+  function mix(a,b,k){return a.map(function(v,i){return Math.round(v+(b[i]-v)*k)})}
+  function rgb(c){return "rgb("+c.join(",")+")"}
+  var g=document.getElementById("stripes"),NS="http://www.w3.org/2000/svg",rects=[];
+  for(var i=0;i<7;i++){
+    var r=document.createElementNS(NS,"rect");
+    r.setAttribute("x",0);r.setAttribute("width",400);
+    r.setAttribute("y",i*19);r.setAttribute("height",i%2?(i===5?15:11):(i===0?30:27));
+    g.appendChild(r);rects.push(r);
+  }
+  var t=document.getElementById("t"),out=document.getElementById("tout"),st=document.getElementById("stage"),ds=document.getElementById("desc"),svg=document.getElementById("wavepath");
+  function render(){
+    var m=+t.value,e=m/f,s=stages[0];
+    stages.forEach(function(x){if(e>=x[0])s=x});
+    var k=Math.min(e/10,1),b=Math.min(Math.max((e-10)/3,0),1);
+    var meat=mix(mix(raw.meat,done.meat,k),burnt.meat,b),fat=mix(mix(raw.fat,done.fat,k),burnt.fat,b);
+    rects.forEach(function(r,i){r.setAttribute("fill",rgb(i%2?fat:meat))});
+    var shrink=k*10;
+    svg.setAttribute("transform","translate(0,"+(shrink*0.6)+") scale(1,"+(1-shrink*0.012)+")");
+    out.textContent=m+" мин";st.textContent=s[1];ds.textContent=s[2];
+    t.setAttribute("aria-valuetext",m+" мин: "+s[1]);
+  }
+  var q=document.getElementById("qr");
+  document.getElementById("qr-open").addEventListener("click",function(){q.showModal()});
+  document.getElementById("qr-close").addEventListener("click",function(){q.close()});
+  q.addEventListener("click",function(e){if(e.target===q)q.close()});
+  var f=1,timer=null,play=document.getElementById("play");
+  function stop(){clearInterval(timer);timer=null;play.textContent="Запустить"}
+  play.addEventListener("click",function(){
+    if(timer){stop();return}
+    if(+t.value>=+t.max)t.value=0;
+    render();play.textContent="Пауза";
+    timer=setInterval(function(){
+      if(+t.value>=+t.max){stop();return}
+      t.value=+t.value+1;render();
+    },1000);
+  });
+  document.getElementById("seg").addEventListener("click",function(ev){
+    var b=ev.target.closest("button");if(!b)return;
+    f=+b.dataset.f;
+    Array.prototype.forEach.call(this.children,function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+    render();
+  });
+  t.addEventListener("input",function(){stop();render()});render();
+})();
+</script>
+</body>
+</html>
